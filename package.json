@@ -1,0 +1,15 @@
+{
+  "name": "playwright-ci-demo",
+  "version": "1.0.0",
+  "description": "Portfolio: Playwright smoke tests + GitHub Actions (Abishek Murugan)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
